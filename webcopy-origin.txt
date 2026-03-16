@@ -1,0 +1,120 @@
+Uri: https://imgnike-a.akamaihd.net/strapi/nike/Jordan_SU_26_P6_Launch_03_13_Dotcom_e_PDP_Mobile_P2_a774e6afbd/Jordan_SU_26_P6_Launch_03_13_Dotcom_e_PDP_Mobile_P2_a774e6afbd.png
+File Name: C:\Downloaded Web Sites\nike.cbf26.com\strapi\nike\Jordan_SU_26_P6_Launch_03_13_Dotcom_e_PDP_Mobile_P2_a774e6afbd\Jordan_SU_26_P6_Launch_03_13_Dotcom_e_PDP_Mobile_P2_a774e6afbd.png
+Content Type: image/jpeg
+
+Uri: https://imgnike-a.akamaihd.net/strapi/nike/Jordan_SU_26_P6_Launch_03_13_Dotcom_e_PDP_Mobile_P3_871527b357/Jordan_SU_26_P6_Launch_03_13_Dotcom_e_PDP_Mobile_P3_871527b357.png
+File Name: C:\Downloaded Web Sites\nike.cbf26.com\strapi\nike\Jordan_SU_26_P6_Launch_03_13_Dotcom_e_PDP_Mobile_P3_871527b357\Jordan_SU_26_P6_Launch_03_13_Dotcom_e_PDP_Mobile_P3_871527b357.png
+Content Type: image/jpeg
+
+Uri: https://nike.cbf26.com/
+File Name: C:\Downloaded Web Sites\nike.cbf26.com\index.htm
+Content Type: text/html
+
+Uri: https://nike.cbf26.com/assets/camiseta-amarela-modelo.png
+File Name: C:\Downloaded Web Sites\nike.cbf26.com\assets\camiseta-amarela-modelo.png
+Content Type: image/png
+
+Uri: https://nike.cbf26.com/assets/camiseta-brasil-azul.png
+File Name: C:\Downloaded Web Sites\nike.cbf26.com\assets\camiseta-brasil-azul.png
+Content Type: image/png
+
+Uri: https://nike.cbf26.com/assets/gift-card-icon.png
+File Name: C:\Downloaded Web Sites\nike.cbf26.com\assets\gift-card-icon.png
+Content Type: image/png
+
+Uri: https://nike.cbf26.com/assets/icon_release_shoes.png
+File Name: C:\Downloaded Web Sites\nike.cbf26.com\assets\icon_release_shoes.png
+Content Type: image/png
+
+Uri: https://nike.cbf26.com/carrinho.css
+File Name: C:\Downloaded Web Sites\nike.cbf26.com\carrinho.css
+Content Type: text/css
+
+Uri: https://nike.cbf26.com/carrinho.html
+File Name: C:\Downloaded Web Sites\nike.cbf26.com\carrinho.html
+Content Type: text/html
+
+Uri: https://nike.cbf26.com/carrinho.js
+File Name: C:\Downloaded Web Sites\nike.cbf26.com\carrinho.js
+Content Type: text/javascript
+
+Uri: https://nike.cbf26.com/images/image_1.jpg
+File Name: C:\Downloaded Web Sites\nike.cbf26.com\images\image_1.jpg
+Content Type: image/jpeg
+
+Uri: https://nike.cbf26.com/images/image_1.png
+File Name: C:\Downloaded Web Sites\nike.cbf26.com\images\image_1.png
+Content Type: image/png
+
+Uri: https://nike.cbf26.com/images/image_2.png
+File Name: C:\Downloaded Web Sites\nike.cbf26.com\images\image_2.png
+Content Type: image/png
+
+Uri: https://nike.cbf26.com/images/image_3.jpg
+File Name: C:\Downloaded Web Sites\nike.cbf26.com\images\image_3.jpg
+Content Type: image/jpeg
+
+Uri: https://nike.cbf26.com/images/image_4.jpg
+File Name: C:\Downloaded Web Sites\nike.cbf26.com\images\image_4.jpg
+Content Type: image/jpeg
+
+Uri: https://nike.cbf26.com/images/image_4.png
+File Name: C:\Downloaded Web Sites\nike.cbf26.com\images\image_4.png
+Content Type: image/png
+
+Uri: https://nike.cbf26.com/images/image_5.jpg
+File Name: C:\Downloaded Web Sites\nike.cbf26.com\images\image_5.jpg
+Content Type: image/jpeg
+
+Uri: https://nike.cbf26.com/images/image_6.png
+File Name: C:\Downloaded Web Sites\nike.cbf26.com\images\image_6.png
+Content Type: image/png
+
+Uri: https://nike.cbf26.com/images/image_7.jpg
+File Name: C:\Downloaded Web Sites\nike.cbf26.com\images\image_7.jpg
+Content Type: image/jpeg
+
+Uri: https://nike.cbf26.com/images/image_7.png
+File Name: C:\Downloaded Web Sites\nike.cbf26.com\images\image_7.png
+Content Type: image/png
+
+Uri: https://nike.cbf26.com/images/jordan-cbf-banner.png
+File Name: C:\Downloaded Web Sites\nike.cbf26.com\images\jordan-cbf-banner.png
+Content Type: image/png
+
+Uri: https://nike.cbf26.com/images/jordan-logo.png
+File Name: C:\Downloaded Web Sites\nike.cbf26.com\images\jordan-logo.png
+Content Type: image/png
+
+Uri: https://nike.cbf26.com/images/logo-cbf.png
+File Name: C:\Downloaded Web Sites\nike.cbf26.com\images\logo-cbf.png
+Content Type: image/png
+
+Uri: https://nike.cbf26.com/index.html
+File Name: C:\Downloaded Web Sites\nike.cbf26.com\index.html
+Content Type: text/html
+
+Uri: https://nike.cbf26.com/media/main10.mp4
+File Name: C:\Downloaded Web Sites\nike.cbf26.com\media\main10.mp4
+Content Type: video/mp4
+
+Uri: https://nike.cbf26.com/script.js
+File Name: C:\Downloaded Web Sites\nike.cbf26.com\script.js
+Content Type: text/javascript
+
+Uri: https://nike.cbf26.com/styles.css
+File Name: C:\Downloaded Web Sites\nike.cbf26.com\styles.css
+Content Type: text/css
+
+Uri: https://static.nike.com.br/v11-262-1/images/brands/logo.svg
+File Name: C:\Downloaded Web Sites\nike.cbf26.com\v11-262-1\images\brands\logo.svg
+Content Type: image/svg+xml
+
+Uri: https://static.nike.com.br/v11-275-0/images/personalization/personalization.svg
+File Name: C:\Downloaded Web Sites\nike.cbf26.com\v11-275-0\images\personalization\personalization.svg
+Content Type: image/svg+xml
+
+Uri: https://www.facebook.com/tr?id=1698382217501175&ev=PageView&noscript=1
+File Name: C:\Downloaded Web Sites\nike.cbf26.com\tr
+Content Type: text/plain
+

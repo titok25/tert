@@ -1,0 +1,25 @@
+﻿<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Meu Carrinho - Nike</title>
+    <link rel="stylesheet" href="carrinho.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Seu Carrinho</h2>
+        <div id="cartItems"></div> <div class="resumo">
+            <p>Total: <strong id="summaryTotal">R$ 0,00</strong></p>
+            <button id="finalizarCompra" class="checkout-btn">Finalizar Pedido</button>
+        </div>
+    </div>
+
+    <script src="carrinho.js"></script>
+    <script>
+        // Sobrescrevemos o clique do botão para levar à Identificação
+        document.getElementById('finalizarCompra').onclick = function() {
+            window.location.href = 'identificacao.html';
+        };
+    </script>
+</body>
+</html>

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Pagamento PIX</title>
+    <link rel="stylesheet" href="carrinho.css">
+</head>
+<body>
+    <div class="container text-center" style="margin-top: 50px;">
+        <h2 id="statusTitle">Gerando seu PIX...</h2>
+        <div id="pixArea" style="display:none;">
+            <p>Copie o código abaixo e pague no seu banco:</p>
+            <textarea id="pixCode" readonly style="width:100%; height:100px; border-radius:10px; padding:10px;"></textarea>
+            <button onclick="copyPix()" class="checkout-btn" style="background:#000;">Copiar Código</button>
+            <p style="margin-top:20px; color:#666;">Aguardando pagamento... ⏳</p>
+        </div>
+    </div>
+
+    <script>
+        async function loadPix() {
+            const cartData = JSON.parse(localStorage.getItem('nikeCloneCart')) || { items: [] };
+            const userData = JSON.parse(localStorage.getItem('userData'));
+            
+            const subtotal = cartData.items.reduce((acc, it) => acc + (it.price * it.quantity), 0);
+
+            const payload = {
+                amount: subtotal,
+                customer: userData,
+                items: cartData.items.map(it => ({
+                    title: it.name,
+                    unitPrice: it.price,
+                    quantity: it.quantity,
+                    tangible: false
+                }))
+            };
+
+            try {
+                const res = await fetch('/api/create-pix-transaction', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(payload)
+                });
+                const result = await res.json();
+
+                if (result.data) {
+                    document.getElementById('statusTitle').innerText = "Pagamento via PIX";
+                    document.getElementById('pixArea').style.display = "block";
+                    document.getElementById('pixCode').value = result.data.qrCode;
+                    startPolling(result.data.id);
+                }
+            } catch (err) { alert("Erro ao gerar PIX."); }
+        }
+
+        function startPolling(id) {
+            setInterval(async () => {
+                const res = await fetch(`/api/check-transaction-status?id=${id}`);
+                const data = await res.json();
+                if (data.status === "PAID") {
+                    localStorage.removeItem('nikeCloneCart');
+                    window.location.href = "sucesso.html";
+                }
+            }, 5000);
+        }
+
+        function copyPix() {
+            const code = document.getElementById('pixCode');
+            code.select();
+            document.execCommand('copy');
+            alert("Código Copiado!");
+        }
+
+        window.onload = loadPix;
+    </script>
+</body>
+</html>
